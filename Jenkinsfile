@@ -30,4 +30,7 @@ pipeline {
             }
         }
     }
+    post {
+        // the post build actions needs to be added here
+    }
 }
